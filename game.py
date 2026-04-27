@@ -78,7 +78,7 @@ while(running):
 
     index = 0
     for enemy in enemies:
-        enemy[0] -= 5
+        enemy[0] -= 2
         if enemy[0] < -64:
             enemies.pop(index)
 
